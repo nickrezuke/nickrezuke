@@ -1,88 +1,76 @@
-## Hi there 👋 I'm Nick Rezuke 
+# Nick Rezuke
 
-<p align="left">
-  <a href="https://nickrezuke.github.io/" target="_blank">🌐 Hosted Website</a> •
-  <a href="https://www.linkedin.com/in/nick-rezuke/" target="_blank">💼 LinkedIn Profile</a> •
-  <a href="mailto:rezuke.n@gmail.com">📧 Email Me</a>
-</p>
+**Software Engineer | Software Engineering Graduate Student**
+
+[Website](https://nickrezuke.github.io/) · [LinkedIn](https://www.linkedin.com/in/nick-rezuke/) · [Email](mailto:rezuke.n@gmail.com)
 
 ---
 
-### 👨‍💻 About Me
+## About
 
-I am a **Software Engineer** that....  <!-- TODO: Elaborate on this section-->
+I'm a software engineer with a background in computer science and professional experience developing internal applications, developer tools, and software solutions across healthcare technology and advanced manufacturing.
 
-- 🚀 **Current Focus:** Developing performant APIs and optimizing cloud infrastructures.
-- 🔭 **I’m currently working on:** [Project Name](https://github.com) — a brief sentence describing your main side project.
-- 🌱 **I’m currently learning:** Advanced System Design, Go (Golang), and Kubernetes.
-- 👯 **I’m looking to collaborate on:** Projects similar to what I have done before.
-- 💬 **Ask me about:** React, Python, database indexing, or open-source contribution.
-- ⚡ **Fun fact:** When I'm not coding, I am usually [insert a hobby, e.g., hiking, roasting coffee, or playing chess].
+I've worked with technologies ranging from modern web development frameworks to industrial automation platforms, with an emphasis on building practical software that solves real problems.
 
----
+I have a B.S. in Computer Science, and am currently pursuing an M.S. in Software Engineering.
 
-### 🧰 Tech Stack & Tools
-<!-- TODO: Replace with my things from resume -->
+Outside of professional work and coursework, I enjoy exploring new technologies, experimenting with software projects, and occasionally getting a little too deep into the world of retro gaming and hardware tinkering.
 
+## Background
 
-#### 🌐 Frontend
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![React](https://shields.io)
+- **Education:** M.S. Software Engineering — Central Connecticut State University (In Progress)
+- **Education:** B.S. Computer Science — 2017
+- **Professional Experience:** Software engineering in healthcare technology and advanced manufacturing
+- **Interests:** Software architecture, application development, automation, developer tooling, and systems engineering
 
-#### ⚙️ Backend & Databases
-![Java](https://shields.io)
-![Python](https://shields.io)
-![NodeJS](https://shields.io)
+## Technologies & Tools
 
-#### ☁️ DevOps & Tools
-![Docker](https://shields.io)
-![AWS](https://shields.io)
-![Git](https://shields.io)
+**Languages**
 
----
+Python · JavaScript · Java · SQL · Bash
 
-### 📊 GitHub Analytics
+**Frameworks & Platforms**
 
-<!-- NOTE: Replace YOUR-USERNAME with your actual GitHub username in both URLs below -->
+React · Angular · Ignition (SCADA)
 
-<p align="center">
-  <img width="48%" src="https://vercel.app" alt="Your Name's GitHub Stats" />
-  <img width="48%" src="https://vercel.app" alt="Top Languages" />
-</p>
+**Development & Infrastructure**
 
----
+Git · Docker · Jenkins · Selenium · Splunk
 
-### 🌟 Featured Projects
+## Selected Projects
 
-#### 1. [Project Name One](https://github.com)
-* **Description:** A short, impactful description of what the project does and the problem it solves.
-* **Tech Stack:** React, Node.js, MongoDB, Docker
+A collection of personal projects, experiments, and software engineering work.
 
-#### 2. [Project Name Two](https://github.com)
-* **Description:** A brief technical summary focusing on your specific architectural or algorithmic contributions.
-* **Tech Stack:** Python, FastAPI, AWS S3, PostgreSQL
+<!-- Replace these entries with actual repositories and meaningful descriptions. -->
 
----
+### [Project Name](REPOSITORY_URL)
 
-### 🌟 Other Projects
+A concise description of the problem this project addresses, what it does, and what you contributed.
 
-#### 1. [Project Name One](https://github.com)
-* **Description:** A short, impactful description of what the project does and the problem it solves.
-* **Tech Stack:** React, Node.js, MongoDB, Docker
+`Language` · `Framework` · `Tools`
 
-#### 2. [Project Name Two](https://github.com)
-* **Description:** A brief technical summary focusing on your specific architectural or algorithmic contributions.
-* **Tech Stack:** Python, FastAPI, AWS S3, PostgreSQL
+### [Project Name](REPOSITORY_URL)
+
+A brief explanation of the project's purpose, interesting technical decisions, or implementation details.
+
+`Language` · `Framework` · `Tools`
+
+### [Project Name](REPOSITORY_URL)
+
+An additional project demonstrating a different area of technical interest or engineering experience.
+
+`Language` · `Framework` · `Tools`
+
+## Currently Exploring
+
+My interests extend beyond my professional experience. I'm particularly interested in:
+
+- Software architecture and system design.
+- AI-assisted development and autonomous coding agents.
+- Local AI models and self-hosted development environments.
+- Developer productivity, automation, and tooling.
+- Systems programming and experimentation with hardware.
 
 ---
 
-### 📈 Contribution History
-
-<p align="center">
-  <img src="https://herokuapp.com" alt="GitHub Streak Stats" />
-</p>
-
-<p align="center">
-  <i>"Clean code always looks like it was written by someone who cares." — Michael Feathers</i>
-</p>
+*Thanks for stopping by. Feel free to explore my repositories or get in touch.*
