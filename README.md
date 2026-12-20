@@ -36,6 +36,7 @@
 \*(***Work-in-Progress***)\* A software project for controlling a Raspberry Pi-powered mecanum-wheel robot, which will handle omnidirectional movement, motor control, sensor integration, and autonomous navigation. This repo will hold the software used for controlling the car once it actualy is built and ready for development.
 
 ---
+
 <details>
 <summary>Click Here for "More About Me"</summary>
 
@@ -62,6 +63,7 @@ Outside of professional work and schoolwork, I enjoy exploring new technologies 
 
 - **Development & Infrastructure:** Git, Docker, Jenkins, Selenium, Splunk
 </details>
+
 ---
 
 ## Currently Working On
