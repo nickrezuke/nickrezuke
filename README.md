@@ -1,27 +1,25 @@
 # Nick Rezuke
 
-**Software Engineer | Software Engineering Graduate Student**
+**Software Engineer | M.S. Software Engineering Student**
 
 [Website](https://nickrezuke.github.io/) · [LinkedIn](https://www.linkedin.com/in/nick-rezuke/) · [Email](mailto:rezuke.n@gmail.com)
 
 ---
 
-## About
+## About Me
 
-I'm a software engineer with a background in computer science and professional experience developing internal applications, developer tools, and software solutions across healthcare technology and advanced manufacturing.
+I'm a software engineer with professional experience developing applications, internal tools, and software solutions across enterprise and manufacturing environments. I've worked across different development platforms and technologies, contributing to projects ranging from internal business applications to production software.
 
-I've worked with technologies ranging from modern web development frameworks to industrial automation platforms, with an emphasis on building practical software that solves real problems.
+I have my B.S. in Computer Science, and I am currently pursuing my M.S. in Software Engineering.
 
-I have a B.S. in Computer Science, and am currently pursuing an M.S. in Software Engineering.
-
-Outside of professional work and coursework, I enjoy exploring new technologies, experimenting with software projects, and occasionally getting a little too deep into the world of retro gaming and hardware tinkering.
+Outside of professional work and schoolwork, I enjoy exploring new technologies and tools, experimenting with new software, and occasionally getting a little deep in a side project.
 
 ## Background
 
-- **Education:** M.S. Software Engineering — Central Connecticut State University (In Progress)
-- **Education:** B.S. Computer Science — 2017
-- **Professional Experience:** Software engineering in healthcare technology and advanced manufacturing
-- **Interests:** Software architecture, application development, automation, developer tooling, and systems engineering
+- **Education:** M.S. Software Engineering — Central Connecticut State University (Expected December 2027)
+- **Education:** B.S. Computer Science — Lehigh University, P.C. Rossin College of Engineering and Applied Science (2017)
+- **Professional Experience:** Software engineering across healthcare technology and advanced manufacturing, working in collaborative development teams.
+- **Interests:** Application development, software architecture, Agile development, CI/CD, automation, and systems engineering.
 
 ## Technologies & Tools
 
@@ -37,39 +35,47 @@ React · Angular · Ignition (SCADA)
 
 Git · Docker · Jenkins · Selenium · Splunk
 
-## Selected Projects
+## My Projects
 
-A collection of personal projects, experiments, and software engineering work.
+### [Sorting Showdown](https://github.com/nickrezuke/Sorting-Showdown)
 
-<!-- Replace these entries with actual repositories and meaningful descriptions. -->
+- A Java application for benchmarking and comparing sorting algorithms by tracking their number of comparisons and exchanges across different input sets. Explores algorithmic efficiency and the practical relationship between input characteristics and sorting performance.
 
-### [Project Name](REPOSITORY_URL)
+### [Cartographer of Impossible Space](https://github.com/nickrezuke/Cartographer-of-Impossible-Space)
 
-A concise description of the problem this project addresses, what it does, and what you contributed.
+- A collaborative game development project centered around an ant cartographer navigating a dungeon filled with Sokoban-style block puzzles and environmental challenges. Originally conceived and led by me, with responsibility for product direction, feature planning, and coordinating the development team.
 
-`Language` · `Framework` · `Tools`
+### [ANSI Theater](https://github.com/nickrezuke/ANSI-Multi-Thread-Theater)
 
-### [Project Name](REPOSITORY_URL)
+- A collection of real-time 3D ASCII / ANSI visual effects and graphics animations, able to be viewed in the terminal with a custom rendering engine built entirely in vanilla Java.
 
-A brief explanation of the project's purpose, interesting technical decisions, or implementation details.
+### [Labyrinth Refactorinth](https://github.com/nickrezuke/Labyrinth-Refactorinth)
 
-`Language` · `Framework` · `Tools`
+- A deep extention / refactor of the ANSI theater project's custom terminal rendering engine into a real-time terminal-based dungeon crawler. This game features enemies and bosses that the player needs to defeat while avoiding taking damage and maintaining health and shields, grid-based navigation and enemy pathfinding, and basic combat mechanics, all rendered through ANSI terminal graphics. Victory awaits players that can navigate the 2D grid and best the powerful enemies in this dungeon crawling adventure.
 
-### [Project Name](REPOSITORY_URL)
+### [Personal Site](https://github.com/nickrezuke/nickrezuke.github.io)
 
-An additional project demonstrating a different area of technical interest or engineering experience.
+- The repo containing the code for my [personal site](https://nickrezuke.github.io/).
 
-`Language` · `Framework` · `Tools`
+### [Smart Fridge](https://github.com/nickrezuke/Smart-Fridge)
 
-## Currently Exploring
+- *Work-in-Progress* A home pantry inventory application designed to track available ingredients, and recommend recipes based on current inventory. Planned functionality includes ingredient management, expiration tracking, recipe matching, and meal-related queries.
 
-My interests extend beyond my professional experience. I'm particularly interested in:
+### [Mecanumobile](https://github.com/nickrezuke/Mecanumobile)
 
-- Software architecture and system design.
-- AI-assisted development and autonomous coding agents.
-- Local AI models and self-hosted development environments.
-- Developer productivity, automation, and tooling.
-- Systems programming and experimentation with hardware.
+- *Work-in-Progress* A software project for controlling a Raspberry Pi-powered mecanum-wheel robot, which will handle omnidirectional movement, motor control, sensor integration, and autonomous navigation. This repo will hold the software used for controlling the car once it actualy is built and ready for development.
+
+## Currently Working On
+
+Currently pursuing an M.S. in Software Engineering at Central Connecticut State University
+
+**Spring 2027 Courses:**
+
+CS [507](https://ccsu.smartcatalogiq.com/en/current/undergraduate-graduate-catalog/all-courses/cs-computer-science/500/cs-507) - Adv Mobile App Development
+
+CS [515](https://ccsu.smartcatalogiq.com/en/current/undergraduate-graduate-catalog/all-courses/cs-computer-science/500/cs-515) - Secure Software Development
+
+CS [530](https://ccsu.smartcatalogiq.com/en/current/undergraduate-graduate-catalog/all-courses/cs-computer-science/500/cs-530) - Advanced Software Engineering
 
 ---
 
